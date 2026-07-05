@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Pharmacy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Sai Pharmacy</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#store">Medicines</a></li>
+            <li><a href="#checker">AI Checker</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+        <h1>Welcome to Sai Pharmacy</h1>
+        <h3>Your Trusted Healthcare Partner in Kurnool</h3>
+        <p>Genuine Medicines | Fast Delivery | 24/7 Health Support in Kurnool</p>
+
+        <button class="btn" id="orderBtn">Order Medicines Now</button>
+
+        <a href="https://wa.me/918897907797" target="_blank">
+            <button>Order on WhatsApp</button>
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Sai Pharmacy is a trusted medicine store in Kurnool. We provide 100% genuine medicines with fast home delivery. Our goal is to make healthcare easy and affordable for everyone. Licensed pharmacy with expert support for all your health needs.</p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div>
+            <h3>Home Delivery</h3>
+            <p>Get medicines delivered to your doorstep within 2 hours in Kurnool city.</p>
+        </div>
+        <div>
+            <h3>Prescription & OTC Medicines</h3>
+            <p>Doctor prescribed medicines and general medicines are available. Prescription is required for prescription medicines.</p>
+        </div>
+        <div>
+            <h3>AI Symptom Checker</h3>
+            <p>Check common symptoms and receive general health guidance.</p>
+        </div>
+    </section>
+
+    <!-- Medicine Store -->
+    <section id="store">
+        <h2>Popular Medicines</h2>
+        <table border="1" cellpadding="10">
+            <tr><th>Medicine</th><th>Price</th></tr>
+            <tr><td>Crocin 500mg Tablet</td><td>₹9.24</td></tr>
+            <tr><td>Dolo 650 Tablet</td><td>₹19.53</td></tr>
+            <tr><td>Digene Gel 200ml</td><td>₹28.50</td></tr>
+            <tr><td>Volini Spray 45g</td><td>₹130.00</td></tr>
+            <tr><td>Electral ORS Powder</td><td>₹22.00</td></tr>
+            <tr><td>Azithromycin 500mg</td><td>Prescription Required</td></tr>
+        </table>
+    </section>
+
+    <!-- AI Symptom Checker -->
+    <section id="checker">
+        <h2>AI Symptom Checker</h2>
+        <p>Select your symptom:</p>
+        <select id="symptom">
+            <option value="">Select</option>
+            <option value="fever">Fever</option>
+            <option value="cold">Cold</option>
+            <option value="headache">Headache</option>
+            <option value="stomach">Stomach Pain</option>
+            <option value="cough">Cough</option>
+            <option value="allergy">Allergy</option>
+            <option value="chest">Chest Pain</option>
+            <option value="breathing">Difficulty Breathing</option>
+        </select>
+        <br><br>
+        <button onclick="checkSymptoms()">Analyze Symptoms</button>
+        <div id="result"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Pharmacy :</strong> Sai Pharmacy</p>
+        <p><strong>WhatsApp :</strong> +91 8897907797</p>
+        <p><strong>Email :</strong> saipharmacykurnool@gmail.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Disclaimer: This website "Sai Pharmacy" is created for educational purposes only. This is not a real pharmacy. Please consult a real doctor and real pharmacy for medical advice.</p>
+        <p>© 2026 Student Project. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ORDER POPUP FORM - I add chesa -->
+    <div id="orderPopup" class="popup">
+      <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <h2>Order Medicines</h2>
+        <form id="orderForm">
+          
+          <label>Person Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+          
+          <label>Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter 10 digit number" required>
+          
+          <label>Address</label>
+          <textarea id="address" rows="3" placeholder="Full address for delivery" required></textarea>
+          
+          <label>Items You Want</label>
+          <input type="text" id="items" placeholder="Ex: Dolo 650, Crocin 500mg" required>
+          
+          <label>Quantity (Max 10 tablets)</label>
+          <input type="number" id="quantity" min="1" max="10" value="1" required>
+          <small>Note: Per item max 10 tablets only</small>
+          
+          <button type="submit">Send Order on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

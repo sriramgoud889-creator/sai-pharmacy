@@ -1,0 +1,173 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+html{ scroll-behavior:smooth; }
+body{ background:#ffffff; color:#1F2937; line-height:1.6; }
+
+/* ===========================
+   NAVBAR - COLOR CHANGED TO BLUE
+=========================== */
+nav{
+    background:#2563EB; /* CHANGED: Green -> Blue */
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+nav h2{ font-size:28px; }
+nav ul{ list-style:none; display:flex; }
+nav ul li{ margin-left:30px; }
+nav ul li a{ text-decoration:none; color:white; font-size:17px; font-weight:500; }
+nav ul li a:hover{ color:#DBEAFE; } /* CHANGED */
+
+/* ===========================
+   HOME - YOUR IMAGE HERE
+=========================== */
+#home{
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('images/medical-bg.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    text-align:center;
+    padding:130px 10%;
+    color:white;
+    min-height: 80vh; /* ADDED */
+}
+#home h1{ font-size:48px; color:#FFFFFF; margin-bottom:15px; text-shadow:0 3px 10px rgba(0,0,0,0.5); }
+#home h3{ font-size:24px; margin-bottom:15px; color:#DBEAFE; text-shadow:0 2px 6px rgba(0,0,0,0.4); } /* CHANGED */
+#home p{ font-size:18px; margin-bottom:30px; color:#DBEAFE; text-shadow:0 2px 6px rgba(0,0,0,0.4); } /* CHANGED */
+#home button{
+    padding:14px 28px; margin:10px; border:none; border-radius:8px;
+    background:#2563EB; /* CHANGED */
+    color:white; font-size:16px; cursor:pointer; transition:0.3s;
+    border:2px solid #FFFFFF; font-weight:600;
+}
+#home button:hover{
+    background:#FFFFFF; color:#2563EB; /* CHANGED */
+    transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+section{ padding:60px 10%; }
+section h2{ text-align:center; color:#2563EB; font-size:34px; margin-bottom:30px; } /* CHANGED */
+
+/* ===========================
+   ABOUT
+=========================== */
+#about p{ max-width:850px; margin:auto; text-align:center; font-size:18px; color:#555; }
+
+/* ===========================
+   SERVICES
+=========================== */
+#services{ background:#f8f8f8; }
+#services div{ background:white; margin:20px auto; padding:25px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,.08); transition: 0.3s; }
+#services div:hover{ transform: translateY(-5px); }
+#services h3{ color:#2563EB; margin-bottom:10px; } /* CHANGED */
+
+/* ===========================
+   MEDICINE STORE
+=========================== */
+table{ width:100%; border-collapse:collapse; margin-top:20px; border-radius:10px; overflow:hidden; }
+table th{ background:#2563EB; color:white; padding:15px; } /* CHANGED */
+table td{ padding:15px; text-align:center; }
+table tr:nth-child(even){ background:#f3f3f3; }
+table tr:hover{ background:#DBEAFE; } /* CHANGED */
+
+/* ===========================
+   AI CHECKER
+=========================== */
+#checker{ background:#DBEAFE; text-align:center; } /* CHANGED */
+#checker p{ margin-bottom:20px; font-size:18px; }
+select{ width:300px; padding:12px; font-size:16px; border:2px solid #2563EB; border-radius:8px; } /* CHANGED */
+#checker button{
+    margin-top:20px; padding:14px 30px; border:none;
+    background:#2563EB; /* CHANGED */
+    color:white; font-size:16px; border-radius:8px; cursor:pointer;
+    border:2px solid #FFFFFF; font-weight:600; transition:0.3s;
+}
+#checker button:hover{ background:#FFFFFF; color:#2563EB; transform: translateY(-3px); } /* CHANGED */
+#result{ margin-top:30px; background:white; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,.1); text-align:left; }
+
+/* ===========================
+   CONTACT
+=========================== */
+#contact{ text-align:center; }
+#contact p{ margin:10px; font-size:18px; }
+#contact a{ color:#2563EB; text-decoration:none; font-weight:bold; } /* CHANGED */
+
+/* ===========================
+   FOOTER
+=========================== */
+footer{ background:#1F2937; color:white; text-align:center; padding:25px; }
+footer p{ margin:10px 0; font-size:15px; }
+
+/* ===========================
+   ORDER POPUP - NEW CODE ADDED
+=========================== */
+.popup{
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    overflow:auto;
+}
+.popup-content{
+    background: white;
+    margin: 5% auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+    animation: slideDown 0.3s;
+}
+@keyframes slideDown {
+    from {transform: translateY(-50px); opacity:0;}
+    to {transform: translateY(0); opacity:1;}
+}
+.popup-content h2{ color:#2563EB; margin-bottom:15px; text-align:center; }
+.popup-content label{ display:block; margin-top:10px; font-weight:600; color:#333; }
+.popup-content input, .popup-content textarea{
+    width:100%; padding:10px; margin-top:5px;
+    border:1px solid #ddd; border-radius:5px; font-size:15px;
+}
+.popup-content small{ color:#777; font-size:12px; }
+.popup-content button{
+    width:100%; margin-top:15px; padding:12px;
+    background:#2563EB; color:white; border:none;
+    border-radius:5px; font-size:16px; cursor:pointer; font-weight:600;
+}
+.popup-content button:hover{ background:#1D4ED8; }
+.close-btn{ float:right; font-size:28px; cursor:pointer; color:#999; }
+.close-btn:hover{ color:#000; }
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+@media(max-width:768px){
+    nav{ flex-direction:column; }
+    nav ul{ flex-direction:column; margin-top:15px; text-align:center; }
+    nav ul li{ margin:10px 0; }
+    #home{ background-attachment: scroll; }
+    #home h1{ font-size:34px; }
+    #home h3{ font-size:20px; }
+    table{ font-size:14px; }
+    select{ width:100%; }
+}
